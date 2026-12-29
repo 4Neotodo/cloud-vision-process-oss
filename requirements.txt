@@ -1,0 +1,7 @@
+google-cloud-vision
+pandas
+openpyxl
+aiolimiter
+tenacity
+tqdm
+python-dotenv
